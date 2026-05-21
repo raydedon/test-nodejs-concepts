@@ -1,0 +1,10 @@
+.tree span:hover {
+    font-weight: bold;
+}
+
+.tree span {
+    cursor: pointer;
+}
+li[data-collapsed="true"] > ul {
+    display: none;
+}

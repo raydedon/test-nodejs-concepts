@@ -1,0 +1,15 @@
+#container {
+    width: 100%;
+}
+
+#draggableElement {
+    height: 50px;
+    width: 100px;
+    border: 5px solid #ccc
+}
+
+#droppableArea {
+    height: 400px;
+    width: 400px;
+    border: 5px solid #ccc
+}
